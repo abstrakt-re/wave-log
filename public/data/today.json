@@ -1,4 +1,60 @@
 {
-  "generated_at": "2026-12-14T07:06:45.990260-05:00",
-  "signals": []
+  "generated_at": "2026-12-14T21:20:48.348246-05:00",
+  "signals": [
+    {
+      "id": "c45cc36b-a387-4c26-870e-5e61247cffdf",
+      "rank": 1,
+      "tags": [
+        "Oracle",
+        "Dow Jones Industrial Average"
+      ],
+      "thesis": "After U.S. stocks declined during Monday's session with the Dow falling nearly 500 points, Oracle reported an earnings and guidance beat as its cloud revenue jumped 80%. The stronger-than-expected revenue growth sent Oracle shares higher after hours and lifted U.S. equity-index futures, helping ease recent market concerns over rising capital costs and the sustainability of the AI boom.",
+      "title": "Oracle beats earnings on 80% cloud revenue surge, lifting U.S. equity futures"
+    },
+    {
+      "id": "233d749f-464e-4ced-bd6b-4faa0653700c",
+      "rank": 2,
+      "tags": [
+        "Reserve Bank of Australia",
+        "Australia",
+        "Gold"
+      ],
+      "thesis": "Australia's central bank sold roughly 36 tons of gold—a little under half of its holdings—and retained the A$7.2 billion ($4.6 billion) in proceeds as foreign currency. The sale comes as gold futures fall following the Federal Reserve's latest interest-rate hike and hawkish outlook.",
+      "title": "Reserve Bank of Australia sells 36 tons of gold, nearly halving its holdings"
+    },
+    {
+      "id": "a843ce7e-8b3e-4677-9e77-7d9955f5d9a5",
+      "rank": 3,
+      "tags": [
+        "China"
+      ],
+      "thesis": "China announced a plan to overhaul the consumption tax on certain goods to give local officials greater incentives to spur household spending and increase revenue. The reform arrives as local governments face credit market stress and doubts over their capacity to support troubled state-backed enterprises.",
+      "title": "China unveils consumption tax overhaul to boost local government revenue and spending"
+    },
+    {
+      "id": "2d6843b3-5427-434f-a0a4-ea1197f8bcdd",
+      "rank": 4,
+      "tags": [
+        "Vietnam",
+        "Boeing",
+        "Donald Trump",
+        "To Lam",
+        "Group of 20",
+        "Florida"
+      ],
+      "thesis": "President Donald Trump and Vietnamese President To Lam announced a trade agreement at the G20 in Florida that eliminates almost all Vietnamese tariffs on U.S. goods. Under the deal, Vietnam will also purchase 20 Boeing jets and spend billions of dollars on U.S. agricultural products.",
+      "title": "U.S. and Vietnam reach trade deal cutting tariffs and securing Boeing and agriculture purchases"
+    },
+    {
+      "id": "ffbe42de-7570-4d2c-9ff0-8bd9550fe7dd",
+      "rank": 5,
+      "tags": [
+        "Strait of Hormuz",
+        "Iran",
+        "Islamic Revolutionary Guard Corps Navy"
+      ],
+      "thesis": "Following Friday's 4% drop in oil prices on hopes of de-escalation in the Iran conflict, Iran's Islamic Revolutionary Guard Corps Navy claimed that five oil tankers hit mines and caught fire in the Strait of Hormuz despite U.S. military escorts. The U.S. disputed Iran's claim, while India's shipping ministry separately reported that a tanker carrying Indian crew members was struck by an unidentified projectile in the strait on Dec. 11.",
+      "title": "U.S. disputes Iranian claim that five oil tankers hit mines in the Strait of Hormuz"
+    }
+  ]
 }
