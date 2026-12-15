@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-15T07:09:43.147262-05:00",
+  "signals": [
+    {
+      "id": "bfe6f19c-f5bf-4c84-9fed-edddda4664af",
+      "rank": 1,
+      "tags": [
+        "Donald Trump",
+        "India"
+      ],
+      "thesis": "Following Indian Prime Minister Narendra Modi's arrival at the G20 summit in Florida and President Donald Trump's earlier remarks that an agreement was very close, Trump touted a $500 billion U.S.-India trade deal. Despite enthusiastic announcements from both sides, specific details of the agreement remain scant.",
+      "title": "Trump announces $500B U.S.-India trade deal though details remain scant"
+    },
+    {
+      "id": "155f829e-ccd6-4325-8ce1-e630f71cedb8",
+      "rank": 2,
+      "tags": [
+        "Tesla",
+        "Brussels"
+      ],
+      "thesis": "Tesla received European Union approval for its assisted driving system, sending the automaker's shares higher. The regulatory clearance follows a slide in Tesla's stock earlier in the month after merger talks with SpaceX ended.",
+      "title": "Tesla gains EU approval for assisted driving system, lifting shares"
+    },
+    {
+      "id": "3a2d4af8-80f5-4743-a176-7933abe37e04",
+      "rank": 3,
+      "tags": [
+        "AstraZeneca",
+        "Rhythm Pharmaceuticals"
+      ],
+      "thesis": "AstraZeneca agreed to acquire U.S. biotech Rhythm Pharmaceuticals for $11.2 billion, securing a niche position in treatments for rare forms of obesity.",
+      "title": "AstraZeneca agrees to acquire Rhythm Pharmaceuticals in $11.2B obesity deal"
+    },
+    {
+      "id": "6451ea2e-fcb1-4b4c-9c14-1d4cef6ea60a",
+      "rank": 4,
+      "tags": [
+        "Commodity Futures Trading Commission"
+      ],
+      "thesis": "A bipartisan coalition of 24 states sued the Commodity Futures Trading Commission to block a rule finalized earlier this month governing prediction markets and expanding federal authority over sports betting.",
+      "title": "Coalition of 24 states sues CFTC to block prediction market and sports betting rule"
+    },
+    {
+      "id": "470d22a2-9e28-478e-a890-d3ffdbf57f10",
+      "rank": 5,
+      "tags": [
+        "Oracle"
+      ],
+      "thesis": "Previously highlighted (2026-12-15): Oracle reported an earnings and guidance beat as its cloud revenue jumped 80%, lifting U.S. equity-index futures and easing market concerns over AI compute demand and capital costs. There is no material new development.",
+      "title": "Oracle earnings beat lifts U.S. stock futures and reassures on AI demand (recap)"
+    }
+  ]
+}
