@@ -1,18 +1,18 @@
-# Wave Log — 2026-12-15
+# Wave Log — 2026-12-16
 
-Updated: 2026-12-15T07:09:43.147262-05:00
+Updated: 2026-12-16T07:08:57.336870-05:00
 
-1. **Trump announces $500B U.S.-India trade deal though details remain scant**  
-   Following Indian Prime Minister Narendra Modi's arrival at the G20 summit in Florida and President Donald Trump's earlier remarks that an agreement was very close, Trump touted a $500 billion U.S.-India trade deal. Despite enthusiastic announcements from both sides, specific details of the agreement remain scant.
+1. **New York Attorney General probes Nvidia as CEO Jensen Huang discloses additional affairs**  
+   The New York Attorney General opened an inquiry into what Nvidia's board and leadership knew about CEO Jensen Huang's relationship with a former Megaspeed executive and the company's dealings with her firm, while sources reported Huang disclosed relationships with at least two more foreign nationals from Slovenia and Taiwan. The escalating governance crisis follows Nvidia's delayed 10-Q filing, Huang's congressional testimony, and a 3.1% drop in Nvidia's stock to $123.62 that erased all gains since his return as CEO.
 
-2. **Tesla gains EU approval for assisted driving system, lifting shares**  
-   Tesla received European Union approval for its assisted driving system, sending the automaker's shares higher. The regulatory clearance follows a slide in Tesla's stock earlier in the month after merger talks with SpaceX ended.
+2. **Trump and Xi agree to cooperate on semiconductors as U.S. signals willingness to export more chips**  
+   President Donald Trump told Chinese President Xi Jinping at the G20 summit that the U.S. is willing to export more semiconductors to China, with both leaders agreeing to cooperate on chips according to Xinhua. Neither side specified which products are covered or whether U.S. export controls will change as the Jan. 10 U.S.-China trade truce deadline approaches.
 
-3. **AstraZeneca agrees to acquire Rhythm Pharmaceuticals in $11.2B obesity deal**  
-   AstraZeneca agreed to acquire U.S. biotech Rhythm Pharmaceuticals for $11.2 billion, securing a niche position in treatments for rare forms of obesity.
+3. **U.S. stocks slide on rate-hike fears despite Oracle gains as NY Fed's Williams signals further hikes**  
+   Reversing the earlier boost to U.S. equity-index futures from Oracle's earnings beat, U.S. stocks slid on Tuesday as concerns over sticky inflation and further interest-rate increases outweighed Oracle's share gains. Adding to the hawkish monetary outlook, New York Fed President John Williams said the central bank will need to continue raising interest rates and cited the impact of artificial intelligence, even as he expects inflation to drift lower.
 
-4. **Coalition of 24 states sues CFTC to block prediction market and sports betting rule**  
-   A bipartisan coalition of 24 states sued the Commodity Futures Trading Commission to block a rule finalized earlier this month governing prediction markets and expanding federal authority over sports betting.
+4. **Imperial Brands shares hit multiyear highs after rejecting Altria and Japan Tobacco takeover bid**  
+   Imperial Brands shares rose to near 10-year highs following a report that the Davidoff cigarette maker's board rejected an initial takeover proposal from Altria Group and Japan Tobacco.
 
-5. **Oracle earnings beat lifts U.S. stock futures and reassures on AI demand (recap)**  
-   Previously highlighted (2026-12-15): Oracle reported an earnings and guidance beat as its cloud revenue jumped 80%, lifting U.S. equity-index futures and easing market concerns over AI compute demand and capital costs. There is no material new development.
+5. **Coinbase launches perpetual futures on 55 stocks for U.S. customers**  
+   Coinbase launched perpetual futures for U.S. customers covering 55 stocks—including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia, and Apple—expanding its push into round-the-clock equity derivatives trading.

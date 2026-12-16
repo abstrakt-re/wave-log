@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-16T07:08:57.336870-05:00",
+  "signals": [
+    {
+      "id": "80120c1c-5169-42ec-a20b-6c91f6588bf2",
+      "rank": 1,
+      "tags": [
+        "New York Attorney General",
+        "Nvidia",
+        "Megaspeed",
+        "Slovenia",
+        "Taiwan"
+      ],
+      "thesis": "The New York Attorney General opened an inquiry into what Nvidia's board and leadership knew about CEO Jensen Huang's relationship with a former Megaspeed executive and the company's dealings with her firm, while sources reported Huang disclosed relationships with at least two more foreign nationals from Slovenia and Taiwan. The escalating governance crisis follows Nvidia's delayed 10-Q filing, Huang's congressional testimony, and a 3.1% drop in Nvidia's stock to $123.62 that erased all gains since his return as CEO.",
+      "title": "New York Attorney General probes Nvidia as CEO Jensen Huang discloses additional affairs"
+    },
+    {
+      "id": "ad795017-13ae-4af5-a606-7480cbf68967",
+      "rank": 2,
+      "tags": [
+        "Donald Trump",
+        "Xi Jinping",
+        "China"
+      ],
+      "thesis": "President Donald Trump told Chinese President Xi Jinping at the G20 summit that the U.S. is willing to export more semiconductors to China, with both leaders agreeing to cooperate on chips according to Xinhua. Neither side specified which products are covered or whether U.S. export controls will change as the Jan. 10 U.S.-China trade truce deadline approaches.",
+      "title": "Trump and Xi agree to cooperate on semiconductors as U.S. signals willingness to export more chips"
+    },
+    {
+      "id": "1e75d59a-48e6-41bb-b3b0-f46d1c5e701d",
+      "rank": 3,
+      "tags": [
+        "Oracle",
+        "John C. Williams",
+        "Federal Reserve Bank of New York"
+      ],
+      "thesis": "Reversing the earlier boost to U.S. equity-index futures from Oracle's earnings beat, U.S. stocks slid on Tuesday as concerns over sticky inflation and further interest-rate increases outweighed Oracle's share gains. Adding to the hawkish monetary outlook, New York Fed President John Williams said the central bank will need to continue raising interest rates and cited the impact of artificial intelligence, even as he expects inflation to drift lower.",
+      "title": "U.S. stocks slide on rate-hike fears despite Oracle gains as NY Fed's Williams signals further hikes"
+    },
+    {
+      "id": "5b2c3154-9e1d-4d8a-b74c-594b80761290",
+      "rank": 4,
+      "tags": [
+        "Imperial Brands",
+        "Japan Tobacco Inc.",
+        "Davidoff",
+        "Altria Group"
+      ],
+      "thesis": "Imperial Brands shares rose to near 10-year highs following a report that the Davidoff cigarette maker's board rejected an initial takeover proposal from Altria Group and Japan Tobacco.",
+      "title": "Imperial Brands shares hit multiyear highs after rejecting Altria and Japan Tobacco takeover bid"
+    },
+    {
+      "id": "ad263080-5567-49be-ab18-4c449dce7b5c",
+      "rank": 5,
+      "tags": [
+        "Coinbase",
+        "JPMorgan Chase",
+        "McDonald's",
+        "Berkshire Hathaway",
+        "Nvidia",
+        "Apple"
+      ],
+      "thesis": "Coinbase launched perpetual futures for U.S. customers covering 55 stocks—including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia, and Apple—expanding its push into round-the-clock equity derivatives trading.",
+      "title": "Coinbase launches perpetual futures on 55 stocks for U.S. customers"
+    }
+  ]
+}
