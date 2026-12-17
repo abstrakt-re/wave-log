@@ -1,66 +1,52 @@
 {
-  "generated_at": "2026-12-16T07:08:57.336870-05:00",
+  "generated_at": "2026-12-17T07:20:12.798639-05:00",
   "signals": [
     {
-      "id": "80120c1c-5169-42ec-a20b-6c91f6588bf2",
+      "id": "c73456b5-31c4-4732-893b-acd7ebb4c6f2",
       "rank": 1,
       "tags": [
-        "New York Attorney General",
-        "Nvidia",
-        "Megaspeed",
-        "Slovenia",
-        "Taiwan"
-      ],
-      "thesis": "The New York Attorney General opened an inquiry into what Nvidia's board and leadership knew about CEO Jensen Huang's relationship with a former Megaspeed executive and the company's dealings with her firm, while sources reported Huang disclosed relationships with at least two more foreign nationals from Slovenia and Taiwan. The escalating governance crisis follows Nvidia's delayed 10-Q filing, Huang's congressional testimony, and a 3.1% drop in Nvidia's stock to $123.62 that erased all gains since his return as CEO.",
-      "title": "New York Attorney General probes Nvidia as CEO Jensen Huang discloses additional affairs"
-    },
-    {
-      "id": "ad795017-13ae-4af5-a606-7480cbf68967",
-      "rank": 2,
-      "tags": [
-        "Donald Trump",
-        "Xi Jinping",
-        "China"
-      ],
-      "thesis": "President Donald Trump told Chinese President Xi Jinping at the G20 summit that the U.S. is willing to export more semiconductors to China, with both leaders agreeing to cooperate on chips according to Xinhua. Neither side specified which products are covered or whether U.S. export controls will change as the Jan. 10 U.S.-China trade truce deadline approaches.",
-      "title": "Trump and Xi agree to cooperate on semiconductors as U.S. signals willingness to export more chips"
-    },
-    {
-      "id": "1e75d59a-48e6-41bb-b3b0-f46d1c5e701d",
-      "rank": 3,
-      "tags": [
-        "Oracle",
-        "John C. Williams",
-        "Federal Reserve Bank of New York"
-      ],
-      "thesis": "Reversing the earlier boost to U.S. equity-index futures from Oracle's earnings beat, U.S. stocks slid on Tuesday as concerns over sticky inflation and further interest-rate increases outweighed Oracle's share gains. Adding to the hawkish monetary outlook, New York Fed President John Williams said the central bank will need to continue raising interest rates and cited the impact of artificial intelligence, even as he expects inflation to drift lower.",
-      "title": "U.S. stocks slide on rate-hike fears despite Oracle gains as NY Fed's Williams signals further hikes"
-    },
-    {
-      "id": "5b2c3154-9e1d-4d8a-b74c-594b80761290",
-      "rank": 4,
-      "tags": [
-        "Imperial Brands",
-        "Japan Tobacco Inc.",
-        "Davidoff",
-        "Altria Group"
-      ],
-      "thesis": "Imperial Brands shares rose to near 10-year highs following a report that the Davidoff cigarette maker's board rejected an initial takeover proposal from Altria Group and Japan Tobacco.",
-      "title": "Imperial Brands shares hit multiyear highs after rejecting Altria and Japan Tobacco takeover bid"
-    },
-    {
-      "id": "ad263080-5567-49be-ab18-4c449dce7b5c",
-      "rank": 5,
-      "tags": [
-        "Coinbase",
-        "JPMorgan Chase",
-        "McDonald's",
-        "Berkshire Hathaway",
-        "Nvidia",
+        "Micron",
         "Apple"
       ],
-      "thesis": "Coinbase launched perpetual futures for U.S. customers covering 55 stocks—including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia, and Apple—expanding its push into round-the-clock equity derivatives trading.",
-      "title": "Coinbase launches perpetual futures on 55 stocks for U.S. customers"
+      "thesis": "Micron and Apple expanded their partnership with an $8.5 billion deal for American-made memory. The agreement sent Micron shares surging 8% and helped lead a broader rally in chip and technology stocks after two sessions of market losses.",
+      "title": "Micron surges 8% on $8.5B Apple partnership for U.S.-made memory"
+    },
+    {
+      "id": "d1f478b4-4440-4c69-a6d6-50e6552a7bb3",
+      "rank": 2,
+      "tags": [
+        "TSMC",
+        "Texas"
+      ],
+      "thesis": "TSMC confirmed plans on Wednesday to spend $22.6 billion to expand its operations in Texas. The buildout comes as Texas faces surging infrastructure demands, with a recent state audit projecting that data centers could triple demand on the state's electric grid.",
+      "title": "TSMC confirms $22.6B Texas expansion plan"
+    },
+    {
+      "id": "1f611094-fdeb-40ed-a493-4043fd4f6eba",
+      "rank": 3,
+      "tags": [
+        "Iran",
+        "Middle East"
+      ],
+      "thesis": "Following earlier disputed claims that five tankers hit mines in the Strait of Hormuz, Iran launched its largest attack yet on merchant shipping in the Middle East in an effort to break the U.S. blockade, increasingly targeting ship-to-ship transfers. Despite the wider attacks and oil ticking higher from four-month lows on Wednesday, crude flows and Persian Gulf exports from the region are holding strong.",
+      "title": "Iran launches largest attack yet on Middle East merchant shipping while oil flows hold firm"
+    },
+    {
+      "id": "c8ca00a4-7f70-4058-99dc-ae4edbf6b982",
+      "rank": 4,
+      "tags": [],
+      "thesis": "U.S. homebuilder sentiment fell to a 15-year low in December as builders contend with higher interest rates, elevated costs, and economic uncertainty. Homebuilders warned that the frozen housing market could weigh on the broader U.S. economy in 2027.",
+      "title": "U.S. homebuilder sentiment drops to 15-year low on high rates and costs"
+    },
+    {
+      "id": "d300160d-0aa4-41ba-82dc-e0eb460c4c52",
+      "rank": 5,
+      "tags": [
+        "Brussels",
+        "TikTok"
+      ],
+      "thesis": "The European Union fined TikTok $2 billion over what regulators cited as harmful and addictive app design.",
+      "title": "EU fines TikTok $2B over addictive app design"
     }
   ]
 }

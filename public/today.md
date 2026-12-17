@@ -1,18 +1,18 @@
-# Wave Log — 2026-12-16
+# Wave Log — 2026-12-17
 
-Updated: 2026-12-16T07:08:57.336870-05:00
+Updated: 2026-12-17T07:20:12.798639-05:00
 
-1. **New York Attorney General probes Nvidia as CEO Jensen Huang discloses additional affairs**  
-   The New York Attorney General opened an inquiry into what Nvidia's board and leadership knew about CEO Jensen Huang's relationship with a former Megaspeed executive and the company's dealings with her firm, while sources reported Huang disclosed relationships with at least two more foreign nationals from Slovenia and Taiwan. The escalating governance crisis follows Nvidia's delayed 10-Q filing, Huang's congressional testimony, and a 3.1% drop in Nvidia's stock to $123.62 that erased all gains since his return as CEO.
+1. **Micron surges 8% on $8.5B Apple partnership for U.S.-made memory**  
+   Micron and Apple expanded their partnership with an $8.5 billion deal for American-made memory. The agreement sent Micron shares surging 8% and helped lead a broader rally in chip and technology stocks after two sessions of market losses.
 
-2. **Trump and Xi agree to cooperate on semiconductors as U.S. signals willingness to export more chips**  
-   President Donald Trump told Chinese President Xi Jinping at the G20 summit that the U.S. is willing to export more semiconductors to China, with both leaders agreeing to cooperate on chips according to Xinhua. Neither side specified which products are covered or whether U.S. export controls will change as the Jan. 10 U.S.-China trade truce deadline approaches.
+2. **TSMC confirms $22.6B Texas expansion plan**  
+   TSMC confirmed plans on Wednesday to spend $22.6 billion to expand its operations in Texas. The buildout comes as Texas faces surging infrastructure demands, with a recent state audit projecting that data centers could triple demand on the state's electric grid.
 
-3. **U.S. stocks slide on rate-hike fears despite Oracle gains as NY Fed's Williams signals further hikes**  
-   Reversing the earlier boost to U.S. equity-index futures from Oracle's earnings beat, U.S. stocks slid on Tuesday as concerns over sticky inflation and further interest-rate increases outweighed Oracle's share gains. Adding to the hawkish monetary outlook, New York Fed President John Williams said the central bank will need to continue raising interest rates and cited the impact of artificial intelligence, even as he expects inflation to drift lower.
+3. **Iran launches largest attack yet on Middle East merchant shipping while oil flows hold firm**  
+   Following earlier disputed claims that five tankers hit mines in the Strait of Hormuz, Iran launched its largest attack yet on merchant shipping in the Middle East in an effort to break the U.S. blockade, increasingly targeting ship-to-ship transfers. Despite the wider attacks and oil ticking higher from four-month lows on Wednesday, crude flows and Persian Gulf exports from the region are holding strong.
 
-4. **Imperial Brands shares hit multiyear highs after rejecting Altria and Japan Tobacco takeover bid**  
-   Imperial Brands shares rose to near 10-year highs following a report that the Davidoff cigarette maker's board rejected an initial takeover proposal from Altria Group and Japan Tobacco.
+4. **U.S. homebuilder sentiment drops to 15-year low on high rates and costs**  
+   U.S. homebuilder sentiment fell to a 15-year low in December as builders contend with higher interest rates, elevated costs, and economic uncertainty. Homebuilders warned that the frozen housing market could weigh on the broader U.S. economy in 2027.
 
-5. **Coinbase launches perpetual futures on 55 stocks for U.S. customers**  
-   Coinbase launched perpetual futures for U.S. customers covering 55 stocks—including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia, and Apple—expanding its push into round-the-clock equity derivatives trading.
+5. **EU fines TikTok $2B over addictive app design**  
+   The European Union fined TikTok $2 billion over what regulators cited as harmful and addictive app design.
