@@ -75,7 +75,7 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  /* On narrow screens the date wraps under the eyebrow, as a second line of the label. */
+  /* On narrow screens the date wraps onto its own line under the eyebrow, still on the right. */
   gap: 6px 16px;
 }
 
@@ -84,9 +84,10 @@ body {
   display: flex;
   align-items: center;
   gap: 2px;
-  /* Each arrow's box is wider than its 8px chevron. Pulling the boxes out lines the chevrons
-     up with the column edges, like the links above. */
-  margin-inline: -8px;
+  /* The auto left margin keeps the date on the right, also when it wraps onto its own line.
+     Each arrow's box is wider than its 8px chevron. Pulling the box out on the right lines
+     the chevron up with the column's edge, like the links above. */
+  margin-inline: auto -8px;
 }
 
 /* A 24px tap target. The negative margins keep it from making the line taller. */
@@ -777,6 +778,12 @@ h1 a:hover {
 
   .masthead::before {
     width: 6px;
+  }
+
+  /* On phones the eyebrow and the date usually take two lines above the title, so the title
+     is a little bigger than the 32px it would shrink to. */
+  h1 {
+    font-size: 2.4rem;
   }
 
   .results {
