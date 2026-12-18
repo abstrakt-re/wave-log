@@ -1,52 +1,54 @@
 {
-  "generated_at": "2026-12-17T07:20:12.798639-05:00",
+  "generated_at": "2026-12-18T07:09:34.588419-05:00",
   "signals": [
     {
-      "id": "c73456b5-31c4-4732-893b-acd7ebb4c6f2",
+      "id": "1cc609dd-5ddb-4cb1-88ff-1f5f6a711436",
       "rank": 1,
       "tags": [
-        "Micron",
-        "Apple"
+        "Brent crude",
+        "Iran",
+        "Strait of Hormuz"
       ],
-      "thesis": "Micron and Apple expanded their partnership with an $8.5 billion deal for American-made memory. The agreement sent Micron shares surging 8% and helped lead a broader rally in chip and technology stocks after two sessions of market losses.",
-      "title": "Micron surges 8% on $8.5B Apple partnership for U.S.-made memory"
+      "thesis": "After oil previously stayed near four-month lows with robust regional flows despite Iran's escalating shipping attacks, Iranian tanker attacks spread beyond the Strait of Hormuz and renewed supply disruption concerns. Brent crude held near $90 a barrel on Friday and remained on track for weekly gains of more than 5%.",
+      "title": "Brent oil holds near $90 on track for 5% weekly gain as Iranian tanker attacks spread beyond Hormuz"
     },
     {
-      "id": "d1f478b4-4440-4c69-a6d6-50e6552a7bb3",
+      "id": "e879cd4d-9492-4dd7-8e88-0af634f40e59",
       "rank": 2,
-      "tags": [
-        "TSMC",
-        "Texas"
-      ],
-      "thesis": "TSMC confirmed plans on Wednesday to spend $22.6 billion to expand its operations in Texas. The buildout comes as Texas faces surging infrastructure demands, with a recent state audit projecting that data centers could triple demand on the state's electric grid.",
-      "title": "TSMC confirms $22.6B Texas expansion plan"
+      "tags": [],
+      "thesis": "Following an 8% surge earlier this week on an $8.5 billion memory deal with Apple, Micron Technology beat earnings estimates and more than quadrupled revenue on AI demand and memory price hikes, but issued a disappointing financial outlook. The lackluster guidance sent Micron shares lower and cooled momentum across artificial intelligence stocks and the broader U.S. equity rally.",
+      "title": "Micron stock drops and tempers U.S. equity rally as disappointing guidance offsets quadrupled revenue"
     },
     {
-      "id": "1f611094-fdeb-40ed-a493-4043fd4f6eba",
+      "id": "8cba33e1-a00c-4d17-8c8a-3bb124b0831f",
       "rank": 3,
       "tags": [
-        "Iran",
-        "Middle East"
+        "India"
       ],
-      "thesis": "Following earlier disputed claims that five tankers hit mines in the Strait of Hormuz, Iran launched its largest attack yet on merchant shipping in the Middle East in an effort to break the U.S. blockade, increasingly targeting ship-to-ship transfers. Despite the wider attacks and oil ticking higher from four-month lows on Wednesday, crude flows and Persian Gulf exports from the region are holding strong.",
-      "title": "Iran launches largest attack yet on Middle East merchant shipping while oil flows hold firm"
+      "thesis": "India is preparing to introduce a bill in Parliament to reform its state-owned banking sector and attract more foreign capital without ceding government control. The planned banking overhaul follows a string of recent trade agreements as New Delhi works to expand exports and capital inflows.",
+      "title": "India prepares bill to raise foreign ownership limits in state-owned banks"
     },
     {
-      "id": "c8ca00a4-7f70-4058-99dc-ae4edbf6b982",
+      "id": "2808171b-c777-407e-9233-a7a1ec49af57",
       "rank": 4,
-      "tags": [],
-      "thesis": "U.S. homebuilder sentiment fell to a 15-year low in December as builders contend with higher interest rates, elevated costs, and economic uncertainty. Homebuilders warned that the frozen housing market could weigh on the broader U.S. economy in 2027.",
-      "title": "U.S. homebuilder sentiment drops to 15-year low on high rates and costs"
+      "tags": [
+        "Nike",
+        "Elliott Hill"
+      ],
+      "thesis": "Nike missed fiscal second-quarter earnings and revenue estimates as sales declined across all of its key markets. The results underscore the challenges facing the sportswear maker as it carries out a turnaround under CEO Elliott Hill.",
+      "title": "Nike misses second-quarter earnings and revenue estimates as sales drop across all key markets"
     },
     {
-      "id": "d300160d-0aa4-41ba-82dc-e0eb460c4c52",
+      "id": "fee94444-e350-4a09-afba-b3d6517df44a",
       "rank": 5,
       "tags": [
-        "Brussels",
-        "TikTok"
+        "Food and Drug Administration",
+        "Novo Nordisk",
+        "Glemway",
+        "Wegovy"
       ],
-      "thesis": "The European Union fined TikTok $2 billion over what regulators cited as harmful and addictive app design.",
-      "title": "EU fines TikTok $2B over addictive app design"
+      "thesis": "The U.S. Food and Drug Administration approved Novo Nordisk's next-generation obesity injection, Glemway. It is the first approved treatment combining GLP-1, the active ingredient in Wegovy, with a compound targeting the amylin pathway, arriving shortly after the FDA expanded approval of rival Eli Lilly's Foundayo pill to Type 2 diabetes.",
+      "title": "FDA approves Novo Nordisk's next-generation obesity injection Glemway"
     }
   ]
 }
