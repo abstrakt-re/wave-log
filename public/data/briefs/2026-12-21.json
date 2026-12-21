@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-21T07:11:39.114130-05:00",
+  "signals": [
+    {
+      "id": "4191b80f-9c9b-46c2-8835-6005e600805d",
+      "rank": 1,
+      "tags": [
+        "Russia"
+      ],
+      "thesis": "Russia's crude oil production dropped to its lowest level in nearly a quarter century as Ukrainian attacks on its refineries left the country struggling to process, export, or store barrels. The decline comes as European Union naval forces step up efforts to board suspected Russian shadow fleet tankers and compounds global oil supply pressures.",
+      "title": "Ukrainian refinery attacks push Russia's crude oil output to 23-year low"
+    },
+    {
+      "id": "5d2eb8f5-c54d-4ac2-8d8b-be9f23ed697a",
+      "rank": 2,
+      "tags": [
+        "Iraq",
+        "Middle East",
+        "OPEC+"
+      ],
+      "thesis": "Following last week's widening Iranian tanker attacks beyond the Strait of Hormuz that kept Brent crude near $90 a barrel, a drone strike hit two tankers in Iraq's territorial waters on Sunday. The attack brings the escalating campaign against regional merchant shipping directly to the waters of OPEC's second-largest producer, driving oil higher after its biggest weekly gain since mid-October.",
+      "title": "Two tankers struck in drone attack off Iraq as Middle East shipping threats escalate"
+    },
+    {
+      "id": "50e70160-f5f9-4d07-8019-9e850ce78b09",
+      "rank": 3,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Nasdaq"
+      ],
+      "thesis": "Following its record November Nasdaq IPO, Anthropic surged 12% to close above a $2 trillion market capitalization for the first time, helping extend Wall Street's tech-led rally. Separately, the company moved to block its Claude models from being used to pretrain new AI models while tightened biosafety safeguards on Opus 5.5 drew criticism from biomedical and open-model researchers.",
+      "title": "Anthropic crosses $2T market cap and blocks Claude from pretraining rival AI models"
+    },
+    {
+      "id": "7d29134e-7340-4320-b118-66a067769b78",
+      "rank": 4,
+      "tags": [
+        "Nvidia",
+        "AI Overwatch Act",
+        "Chip Security Act",
+        "MATCH Act",
+        "National Defense Authorization Act"
+      ],
+      "thesis": "Amid congressional investigations into Nvidia and scrutiny of advanced chips reaching China, the Senate approved legislation incorporating the AI Overwatch Act, Chip Security Act, and MATCH Act and sent it to the House. Separately, the Senate voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome a filibuster and stalling the annual defense bill for the first time in over six decades.",
+      "title": "Senate passes AI chip export control bills while annual defense bill fails cloture"
+    },
+    {
+      "id": "27724bd1-dd77-457d-b95a-44df83df373e",
+      "rank": 5,
+      "tags": [
+        "GQG Partners Inc.",
+        "Gautam Adani"
+      ],
+      "thesis": "Funds managed by emerging-markets investor GQG Partners sold $1 billion worth of shares in billionaire Gautam Adani's flagship company in an open-market transaction on Monday.",
+      "title": "GQG Partners offloads $1B of Adani flagship shares"
+    }
+  ]
+}
