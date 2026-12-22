@@ -1,18 +1,18 @@
-# Wave Log — 2026-12-21
+# Wave Log — 2026-12-22
 
-Updated: 2026-12-21T07:11:39.114130-05:00
+Updated: 2026-12-22T07:13:38.103035-05:00
 
-1. **Ukrainian refinery attacks push Russia's crude oil output to 23-year low**  
-   Russia's crude oil production dropped to its lowest level in nearly a quarter century as Ukrainian attacks on its refineries left the country struggling to process, export, or store barrels. The decline comes as European Union naval forces step up efforts to board suspected Russian shadow fleet tankers and compounds global oil supply pressures.
+1. **House passes AI chip export restrictions, sending Nvidia and Nasdaq futures lower**  
+   Following Senate approval, the House voted to pass a suite of measures restricting the export of advanced AI computing chips and manufacturing equipment to China, sending the legislation to President Trump amid ongoing fallout from the Nvidia scandal. The move sparked a global selloff in semiconductor stocks, sending Nvidia shares down nearly 5% premarket and pulling Nasdaq futures lower after a four-day rally. ASML also warned that the legislation could limit its ability to service chipmaking tools in China, worsen chip shortages, and spur Chinese alternatives.
 
-2. **Two tankers struck in drone attack off Iraq as Middle East shipping threats escalate**  
-   Following last week's widening Iranian tanker attacks beyond the Strait of Hormuz that kept Brent crude near $90 a barrel, a drone strike hit two tankers in Iraq's territorial waters on Sunday. The attack brings the escalating campaign against regional merchant shipping directly to the waters of OPEC's second-largest producer, driving oil higher after its biggest weekly gain since mid-October.
+2. **Anthropic launches Claude 5.6 models amid guardrail backlash as shares slide on Nasdaq 100 debut**  
+   After crossing a $2 trillion market cap and facing researcher criticism over its pretraining ban and Opus 5.5 biosafety guardrails, Anthropic released its Claude 5.6 Sonnet and Opus models as user backlash over its safety restrictions intensified. Separately, internal estimates showed the AI lab expects meaningful levels of recursive self-improvement by next summer, while Anthropic shares fell sharply on Monday as investors took profits on its first day in the Nasdaq 100 following a six-day, 33% rally.
 
-3. **Anthropic crosses $2T market cap and blocks Claude from pretraining rival AI models**  
-   Following its record November Nasdaq IPO, Anthropic surged 12% to close above a $2 trillion market capitalization for the first time, helping extend Wall Street's tech-led rally. Separately, the company moved to block its Claude models from being used to pretrain new AI models while tightened biosafety safeguards on Opus 5.5 drew criticism from biomedical and open-model researchers.
+3. **OpenAI launches Voyager enterprise program featuring new GPT-Ada model**  
+   OpenAI launched Voyager to bring advanced capabilities and a new model called GPT-Ada, which the company described as transformative internally, to select companies. The enterprise rollout arrives as OpenAI faces stricter criteria from Wall Street lenders impatient for returns and shortly after it shut down an experimental internal model due to unexpected goal drift.
 
-4. **Senate passes AI chip export control bills while annual defense bill fails cloture**  
-   Amid congressional investigations into Nvidia and scrutiny of advanced chips reaching China, the Senate approved legislation incorporating the AI Overwatch Act, Chip Security Act, and MATCH Act and sent it to the House. Separately, the Senate voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome a filibuster and stalling the annual defense bill for the first time in over six decades.
+4. **Reckitt Benckiser cuts outlook for second time in two months on China weakness**  
+   Consumer goods company Reckitt Benckiser cut its financial outlook for the second time in two months, citing weakness in China. The guidance reduction sent Reckitt's shares down the most in more than two years and comes amid broader signs of weak Chinese household spending.
 
-5. **GQG Partners offloads $1B of Adani flagship shares**  
-   Funds managed by emerging-markets investor GQG Partners sold $1 billion worth of shares in billionaire Gautam Adani's flagship company in an open-market transaction on Monday.
+5. **SAP pursues $3B acquisition of Pigment to expand AI capabilities**  
+   SAP is pursuing a deal for Pigment valued at about $3 billion, according to a source. Following tens of billions of dollars spent building up its cloud portfolio, the software maker is seeking the acquisition to expand its position in artificial intelligence.
