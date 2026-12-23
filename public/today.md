@@ -1,18 +1,18 @@
-# Wave Log — 2026-12-22
+# Wave Log — 2026-12-23
 
-Updated: 2026-12-22T07:13:38.103035-05:00
+Updated: 2026-12-23T07:09:16.099568-05:00
 
-1. **House passes AI chip export restrictions, sending Nvidia and Nasdaq futures lower**  
-   Following Senate approval, the House voted to pass a suite of measures restricting the export of advanced AI computing chips and manufacturing equipment to China, sending the legislation to President Trump amid ongoing fallout from the Nvidia scandal. The move sparked a global selloff in semiconductor stocks, sending Nvidia shares down nearly 5% premarket and pulling Nasdaq futures lower after a four-day rally. ASML also warned that the legislation could limit its ability to service chipmaking tools in China, worsen chip shortages, and spur Chinese alternatives.
+1. **Trump casts doubt on signing AI chip export bill as China mulls rare earth ban**  
+   After the House passed bipartisan legislation restricting advanced AI chip exports to China and triggered a semiconductor stock selloff, President Trump cast doubt on whether he will sign the bill, stating it could harm the U.S. chip industry. Meanwhile, Reuters reported that Beijing is considering broad new restrictions on rare earth exports, including a potential outright ban, leaving U.S. stock futures muted and Asian equities mixed.
 
-2. **Anthropic launches Claude 5.6 models amid guardrail backlash as shares slide on Nasdaq 100 debut**  
-   After crossing a $2 trillion market cap and facing researcher criticism over its pretraining ban and Opus 5.5 biosafety guardrails, Anthropic released its Claude 5.6 Sonnet and Opus models as user backlash over its safety restrictions intensified. Separately, internal estimates showed the AI lab expects meaningful levels of recursive self-improvement by next summer, while Anthropic shares fell sharply on Monday as investors took profits on its first day in the Nasdaq 100 following a six-day, 33% rally.
+2. **Oil drops as Trump rules out immediate Iran strikes following Middle East shipping rally**  
+   Oil futures settled higher on Tuesday as multiplying attacks on Middle East shipping and infrastructure stoked supply concerns, but prices dropped on Wednesday after President Trump stated there is no immediate plan for new military action against Iran. Trump's remarks followed his first meeting with Israeli Prime Minister Gadi Eisenkot and came hours after Benjamin Netanyahu urged new strikes.
 
-3. **OpenAI launches Voyager enterprise program featuring new GPT-Ada model**  
-   OpenAI launched Voyager to bring advanced capabilities and a new model called GPT-Ada, which the company described as transformative internally, to select companies. The enterprise rollout arrives as OpenAI faces stricter criteria from Wall Street lenders impatient for returns and shortly after it shut down an experimental internal model due to unexpected goal drift.
+3. **SpaceX completes first full recovery of Starship booster and upper stage**  
+   Following an aborted launch attempt earlier in the week due to a propellant leak, SpaceX completed the first recovery of both sections of its Starship rocket in a single mission, catching the booster on Monday and landing the upper-stage spacecraft back at its South Texas launchpad on Tuesday. Industry executives noted the milestone could fundamentally reduce the cost of delivering mass to orbit.
 
-4. **Reckitt Benckiser cuts outlook for second time in two months on China weakness**  
-   Consumer goods company Reckitt Benckiser cut its financial outlook for the second time in two months, citing weakness in China. The guidance reduction sent Reckitt's shares down the most in more than two years and comes amid broader signs of weak Chinese household spending.
+4. **KB Home forecasts first-quarter revenue contraction on high mortgage rates**  
+   KB Home projected that its first-quarter revenue will shrink following a steep annual decline, falling short of expectations. The homebuilder cited persistently high mortgage borrowing costs and weak housing demand heading into 2027.
 
-5. **SAP pursues $3B acquisition of Pigment to expand AI capabilities**  
-   SAP is pursuing a deal for Pigment valued at about $3 billion, according to a source. Following tens of billions of dollars spent building up its cloud portfolio, the software maker is seeking the acquisition to expand its position in artificial intelligence.
+5. **Mistral releases Mistral Discovery for scientific research**  
+   Following last week's release of its Mistral 5 Nano and Flash models, Mistral unveiled Mistral Discovery to bring frontier AI capabilities to scientists, alongside a new $1,800 Max-Tier usage plan.

@@ -1,62 +1,59 @@
 {
-  "generated_at": "2026-12-22T07:13:38.103035-05:00",
+  "generated_at": "2026-12-23T07:09:16.099568-05:00",
   "signals": [
     {
-      "id": "6bce6e22-13cd-4b92-a09a-3c74dd79c6cc",
+      "id": "e4d024cd-4c3e-4078-af60-a777264abac0",
       "rank": 1,
       "tags": [
-        "Nvidia",
-        "Nasdaq Futures",
-        "China",
         "Donald Trump",
-        "ASML"
-      ],
-      "thesis": "Following Senate approval, the House voted to pass a suite of measures restricting the export of advanced AI computing chips and manufacturing equipment to China, sending the legislation to President Trump amid ongoing fallout from the Nvidia scandal. The move sparked a global selloff in semiconductor stocks, sending Nvidia shares down nearly 5% premarket and pulling Nasdaq futures lower after a four-day rally. ASML also warned that the legislation could limit its ability to service chipmaking tools in China, worsen chip shortages, and spur Chinese alternatives.",
-      "title": "House passes AI chip export restrictions, sending Nvidia and Nasdaq futures lower"
-    },
-    {
-      "id": "80328829-4de0-43e2-ace9-8c41317c7a95",
-      "rank": 2,
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "Nasdaq 100",
-        "Claude 5.6 Opus",
-        "Claude 5.6 Sonnet"
-      ],
-      "thesis": "After crossing a $2 trillion market cap and facing researcher criticism over its pretraining ban and Opus 5.5 biosafety guardrails, Anthropic released its Claude 5.6 Sonnet and Opus models as user backlash over its safety restrictions intensified. Separately, internal estimates showed the AI lab expects meaningful levels of recursive self-improvement by next summer, while Anthropic shares fell sharply on Monday as investors took profits on its first day in the Nasdaq 100 following a six-day, 33% rally.",
-      "title": "Anthropic launches Claude 5.6 models amid guardrail backlash as shares slide on Nasdaq 100 debut"
-    },
-    {
-      "id": "a3ae739a-26af-41e0-aafc-38cfcd413ca5",
-      "rank": 3,
-      "tags": [
-        "OpenAI",
-        "Voyager",
-        "GPT-Ada"
-      ],
-      "thesis": "OpenAI launched Voyager to bring advanced capabilities and a new model called GPT-Ada, which the company described as transformative internally, to select companies. The enterprise rollout arrives as OpenAI faces stricter criteria from Wall Street lenders impatient for returns and shortly after it shut down an experimental internal model due to unexpected goal drift.",
-      "title": "OpenAI launches Voyager enterprise program featuring new GPT-Ada model"
-    },
-    {
-      "id": "8001445d-00cf-4767-ab46-1b7fa3f2f390",
-      "rank": 4,
-      "tags": [
-        "Reckitt Benckiser Group Plc",
         "China"
       ],
-      "thesis": "Consumer goods company Reckitt Benckiser cut its financial outlook for the second time in two months, citing weakness in China. The guidance reduction sent Reckitt's shares down the most in more than two years and comes amid broader signs of weak Chinese household spending.",
-      "title": "Reckitt Benckiser cuts outlook for second time in two months on China weakness"
+      "thesis": "After the House passed bipartisan legislation restricting advanced AI chip exports to China and triggered a semiconductor stock selloff, President Trump cast doubt on whether he will sign the bill, stating it could harm the U.S. chip industry. Meanwhile, Reuters reported that Beijing is considering broad new restrictions on rare earth exports, including a potential outright ban, leaving U.S. stock futures muted and Asian equities mixed.",
+      "title": "Trump casts doubt on signing AI chip export bill as China mulls rare earth ban"
     },
     {
-      "id": "8e5a29bd-7aa6-4c40-b319-856636bf7a5f",
+      "id": "45797e3c-da7e-44c2-b5a5-2a3c757369f7",
+      "rank": 2,
+      "tags": [
+        "Oil",
+        "Donald Trump",
+        "Iran",
+        "Middle East",
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu"
+      ],
+      "thesis": "Oil futures settled higher on Tuesday as multiplying attacks on Middle East shipping and infrastructure stoked supply concerns, but prices dropped on Wednesday after President Trump stated there is no immediate plan for new military action against Iran. Trump's remarks followed his first meeting with Israeli Prime Minister Gadi Eisenkot and came hours after Benjamin Netanyahu urged new strikes.",
+      "title": "Oil drops as Trump rules out immediate Iran strikes following Middle East shipping rally"
+    },
+    {
+      "id": "aacb0387-e247-4cb5-a010-f243d3bac3ad",
+      "rank": 3,
+      "tags": [
+        "SpaceX",
+        "Starship",
+        "South Texas"
+      ],
+      "thesis": "Following an aborted launch attempt earlier in the week due to a propellant leak, SpaceX completed the first recovery of both sections of its Starship rocket in a single mission, catching the booster on Monday and landing the upper-stage spacecraft back at its South Texas launchpad on Tuesday. Industry executives noted the milestone could fundamentally reduce the cost of delivering mass to orbit.",
+      "title": "SpaceX completes first full recovery of Starship booster and upper stage"
+    },
+    {
+      "id": "7538db17-970a-42a4-89f9-83d47cea4d53",
+      "rank": 4,
+      "tags": [
+        "KB Home"
+      ],
+      "thesis": "KB Home projected that its first-quarter revenue will shrink following a steep annual decline, falling short of expectations. The homebuilder cited persistently high mortgage borrowing costs and weak housing demand heading into 2027.",
+      "title": "KB Home forecasts first-quarter revenue contraction on high mortgage rates"
+    },
+    {
+      "id": "828889be-e978-42cf-9202-41c6af60437e",
       "rank": 5,
       "tags": [
-        "SAP",
-        "Pigment"
+        "Mistral AI",
+        "Mistral Discovery"
       ],
-      "thesis": "SAP is pursuing a deal for Pigment valued at about $3 billion, according to a source. Following tens of billions of dollars spent building up its cloud portfolio, the software maker is seeking the acquisition to expand its position in artificial intelligence.",
-      "title": "SAP pursues $3B acquisition of Pigment to expand AI capabilities"
+      "thesis": "Following last week's release of its Mistral 5 Nano and Flash models, Mistral unveiled Mistral Discovery to bring frontier AI capabilities to scientists, alongside a new $1,800 Max-Tier usage plan.",
+      "title": "Mistral releases Mistral Discovery for scientific research"
     }
   ]
 }
