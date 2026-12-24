@@ -1,59 +1,58 @@
 {
-  "generated_at": "2026-12-23T07:09:16.099568-05:00",
+  "generated_at": "2026-12-24T07:28:34.346622-05:00",
   "signals": [
     {
-      "id": "e4d024cd-4c3e-4078-af60-a777264abac0",
+      "id": "fa33b239-191c-451a-aa1d-95e3ec8dd56b",
       "rank": 1,
       "tags": [
-        "Donald Trump",
-        "China"
+        "China",
+        "Donald Trump"
       ],
-      "thesis": "After the House passed bipartisan legislation restricting advanced AI chip exports to China and triggered a semiconductor stock selloff, President Trump cast doubt on whether he will sign the bill, stating it could harm the U.S. chip industry. Meanwhile, Reuters reported that Beijing is considering broad new restrictions on rare earth exports, including a potential outright ban, leaving U.S. stock futures muted and Asian equities mixed.",
-      "title": "Trump casts doubt on signing AI chip export bill as China mulls rare earth ban"
+      "thesis": "The U.S. and China agreed to extend their trade truce by six months through July 10, lifting U.S. stock futures as well as emerging-market equities and currencies. The extension arrives as semiconductor stocks swing after President Trump cast doubt on whether he will sign newly passed bipartisan legislation tightening AI chip export controls to China.",
+      "title": "U.S. and China extend trade truce through July as Trump weighs AI chip export bill"
     },
     {
-      "id": "45797e3c-da7e-44c2-b5a5-2a3c757369f7",
+      "id": "9a079288-ba04-4966-ad74-37bdd6d3b6b7",
       "rank": 2,
       "tags": [
-        "Oil",
-        "Donald Trump",
-        "Iran",
-        "Middle East",
-        "Gadi Eisenkot",
-        "Benjamin Netanyahu"
+        "Federal Reserve"
       ],
-      "thesis": "Oil futures settled higher on Tuesday as multiplying attacks on Middle East shipping and infrastructure stoked supply concerns, but prices dropped on Wednesday after President Trump stated there is no immediate plan for new military action against Iran. Trump's remarks followed his first meeting with Israeli Prime Minister Gadi Eisenkot and came hours after Benjamin Netanyahu urged new strikes.",
-      "title": "Oil drops as Trump rules out immediate Iran strikes following Middle East shipping rally"
+      "thesis": "Wednesday's U.S. personal consumption expenditures price data—the Federal Reserve's preferred inflation gauge—came in slightly higher than economists expected, reinforcing bond market expectations for further Fed interest-rate hikes in 2027. Despite the hotter reading, Treasuries traded in a narrow range with 10-year yields remaining anchored near 5%.",
+      "title": "Hotter-than-expected U.S. PCE inflation cements outlook for 2027 Fed rate hikes"
     },
     {
-      "id": "aacb0387-e247-4cb5-a010-f243d3bac3ad",
+      "id": "a09ab928-ce08-4e9b-9471-4653cac03ff2",
       "rank": 3,
       "tags": [
-        "SpaceX",
-        "Starship",
-        "South Texas"
+        "Imperial",
+        "Imperial Brands",
+        "Altria",
+        "Japan Tobacco Inc.",
+        "FTSE 100",
+        "Framtiden Holdings"
       ],
-      "thesis": "Following an aborted launch attempt earlier in the week due to a propellant leak, SpaceX completed the first recovery of both sections of its Starship rocket in a single mission, catching the booster on Monday and landing the upper-stage spacecraft back at its South Texas launchpad on Tuesday. Industry executives noted the milestone could fundamentally reduce the cost of delivering mass to orbit.",
-      "title": "SpaceX completes first full recovery of Starship booster and upper stage"
+      "thesis": "U.K. tobacco company Imperial Brands said it is prepared to recommend the latest takeover proposal from Altria and Japan Tobacco if a formal offer is made, sending its shares up 5% to lead FTSE 100 risers. Meanwhile, shareholder Framtiden Holdings, which holds 1.4 million shares, criticized the bid as too low and is pushing for a higher offer of £52 per share.",
+      "title": "Imperial Brands ready to recommend Altria and Japan Tobacco takeover despite investor pushback"
     },
     {
-      "id": "7538db17-970a-42a4-89f9-83d47cea4d53",
+      "id": "723d22df-e7a7-4fcd-90f6-0581afe2c5d6",
       "rank": 4,
       "tags": [
-        "KB Home"
+        "Anglo American Plc",
+        "Santiago",
+        "Chile"
       ],
-      "thesis": "KB Home projected that its first-quarter revenue will shrink following a steep annual decline, falling short of expectations. The homebuilder cited persistently high mortgage borrowing costs and weak housing demand heading into 2027.",
-      "title": "KB Home forecasts first-quarter revenue contraction on high mortgage rates"
+      "thesis": "Following an initial 10-day shutdown order after spills into waterways supplying Santiago, Chile's mining regulator ordered Anglo American's Los Bronces copper mine to remain shut indefinitely until the company implements corrective safety measures. The earlier closure had already contributed to global copper supply concerns and a rebound in copper prices from a one-year low.",
+      "title": "Chilean regulator orders open-ended halt at Anglo American copper mine"
     },
     {
-      "id": "828889be-e978-42cf-9202-41c6af60437e",
+      "id": "88c88a3d-8af8-493d-bd32-f18742f47ce0",
       "rank": 5,
       "tags": [
-        "Mistral AI",
-        "Mistral Discovery"
+        "Bitcoin"
       ],
-      "thesis": "Following last week's release of its Mistral 5 Nano and Flash models, Mistral unveiled Mistral Discovery to bring frontier AI capabilities to scientists, alongside a new $1,800 Max-Tier usage plan.",
-      "title": "Mistral releases Mistral Discovery for scientific research"
+      "thesis": "Bitcoin traders are bracing for a $9 billion Christmas options expiry. The expiration comes after Bitcoin gave up its post-2024 election gains in early December and as institutional demand faces headwinds from expected 2027 Federal Reserve rate hikes and quantum computing concerns.",
+      "title": "Bitcoin faces $9B Christmas options expiry"
     }
   ]
 }
