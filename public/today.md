@@ -1,18 +1,15 @@
-# Wave Log — 2026-12-24
+# Wave Log — 2026-12-25
 
-Updated: 2026-12-24T07:28:34.346622-05:00
+Updated: 2026-12-25T07:08:12.767225-05:00
 
-1. **U.S. and China extend trade truce through July as Trump weighs AI chip export bill**  
-   The U.S. and China agreed to extend their trade truce by six months through July 10, lifting U.S. stock futures as well as emerging-market equities and currencies. The extension arrives as semiconductor stocks swing after President Trump cast doubt on whether he will sign newly passed bipartisan legislation tightening AI chip export controls to China.
+1. **Trump vows to sign AI chip export bill, lifting rare-earth stocks despite U.S.-China trade truce**  
+   After previously casting doubt on whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips to China, President Trump said he will sign the bill into law. The reversal sparked a rebound in rare-earth stocks from steep losses on renewed concerns that Beijing could retaliate with rare earth export curbs, even as broader U.S. equities closed higher on Christmas Eve following the six-month extension of the U.S.-China trade truce.
 
-2. **Hotter-than-expected U.S. PCE inflation cements outlook for 2027 Fed rate hikes**  
-   Wednesday's U.S. personal consumption expenditures price data—the Federal Reserve's preferred inflation gauge—came in slightly higher than economists expected, reinforcing bond market expectations for further Fed interest-rate hikes in 2027. Despite the hotter reading, Treasuries traded in a narrow range with 10-year yields remaining anchored near 5%.
+2. **China's central bank warns of bond-market risks after yields hit record lows**  
+   China's central bank highlighted risks in the nation's bond market and stated it will closely monitor irrational trading by major investors. The warning follows a bond rally driven by household saving and weak business borrowing that pushed Chinese government bond yields to record lows.
 
-3. **Imperial Brands ready to recommend Altria and Japan Tobacco takeover despite investor pushback**  
-   U.K. tobacco company Imperial Brands said it is prepared to recommend the latest takeover proposal from Altria and Japan Tobacco if a formal offer is made, sending its shares up 5% to lead FTSE 100 risers. Meanwhile, shareholder Framtiden Holdings, which holds 1.4 million shares, criticized the bid as too low and is pushing for a higher offer of £52 per share.
+3. **London Metal Exchange makes fourth intervention in aluminum trading to ease squeeze**  
+   The London Metal Exchange intervened in aluminum trading for a fourth time to ease a protracted market squeeze that continues to expose producers and traders to potential losses.
 
-4. **Chilean regulator orders open-ended halt at Anglo American copper mine**  
-   Following an initial 10-day shutdown order after spills into waterways supplying Santiago, Chile's mining regulator ordered Anglo American's Los Bronces copper mine to remain shut indefinitely until the company implements corrective safety measures. The earlier closure had already contributed to global copper supply concerns and a rebound in copper prices from a one-year low.
-
-5. **Bitcoin faces $9B Christmas options expiry**  
-   Bitcoin traders are bracing for a $9 billion Christmas options expiry. The expiration comes after Bitcoin gave up its post-2024 election gains in early December and as institutional demand faces headwinds from expected 2027 Federal Reserve rate hikes and quantum computing concerns.
+4. **Dutch court orders Meta to halt smart glasses sales in the Netherlands**  
+   A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands, dealing a regulatory setback to the company's hardware and AI wearables push in Europe.
