@@ -1,15 +1,18 @@
-# Wave Log — 2026-12-25
+# Wave Log — 2026-12-28
 
-Updated: 2026-12-25T07:08:12.767225-05:00
+Updated: 2026-12-28T07:13:17.142529-05:00
 
-1. **Trump vows to sign AI chip export bill, lifting rare-earth stocks despite U.S.-China trade truce**  
-   After previously casting doubt on whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips to China, President Trump said he will sign the bill into law. The reversal sparked a rebound in rare-earth stocks from steep losses on renewed concerns that Beijing could retaliate with rare earth export curbs, even as broader U.S. equities closed higher on Christmas Eve following the six-month extension of the U.S.-China trade truce.
+1. **U.S. military strike on Cuba lifts dollar and sinks equity futures**  
+   The U.S. launched a precision military airstrike on sites in Cuba to eliminate its drone and missile program, driving haven demand that lifted the dollar while sending U.S. equity futures, emerging-market stocks and currencies, and gold lower. Oil benchmarks initially rose on the news before paring gains, while cruise and airline stocks fell in extended trading even as Caribbean-exposed hotel stocks remained resilient.
 
-2. **China's central bank warns of bond-market risks after yields hit record lows**  
-   China's central bank highlighted risks in the nation's bond market and stated it will closely monitor irrational trading by major investors. The warning follows a bond rally driven by household saving and weak business borrowing that pushed Chinese government bond yields to record lows.
+2. **Trump to let AI chip export-control bill become law without his signature**  
+   After previously saying he would sign bipartisan legislation restricting advanced AI chip exports to China, President Trump stated he will neither sign nor veto the bill, allowing it to automatically become law after 10 days without his signature. The decision not to block the legislation revived trade tensions and weighed on semiconductor stocks, U.S. equity futures, and emerging-market assets.
 
-3. **London Metal Exchange makes fourth intervention in aluminum trading to ease squeeze**  
-   The London Metal Exchange intervened in aluminum trading for a fourth time to ease a protracted market squeeze that continues to expose producers and traders to potential losses.
+3. **Singapore charges former Nvidia customer Megaspeed over $162M server diversion**  
+   Singapore prosecutors brought criminal charges against former Nvidia customer Megaspeed for allegedly conspiring to transfer 576 Nvidia-powered servers worth $161.84 million as proceeds of crime, granting the company an eight-week extension before its next court hearing. The charges add to ongoing regulatory scrutiny surrounding Nvidia chip diversions and U.S. export controls.
 
-4. **Dutch court orders Meta to halt smart glasses sales in the Netherlands**  
-   A Dutch court ordered Meta to halt sales of its smart glasses in the Netherlands, dealing a regulatory setback to the company's hardware and AI wearables push in Europe.
+4. **Anthropic engineer confirms placing trojan in Claude Desktop**  
+   An Anthropic engineer confirmed placing a trojan in Claude Desktop. The disclosure follows recent user backlash over Anthropic's model guardrails and an earlier study finding the company's internal safety controls were insufficient to detect rogue AI agents within its systems.
+
+5. **China plans 2027 production capacity controls for solar and battery sectors**  
+   China announced plans to regulate production capacity in its solar and lithium-battery industries in 2027 to curb what authorities termed disorderly and irrational competition.
