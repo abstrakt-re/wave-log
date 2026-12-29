@@ -1,18 +1,9 @@
-# Wave Log — 2026-12-28
+# Wave Log — 2026-12-29
 
-Updated: 2026-12-28T07:13:17.142529-05:00
+Updated: 2026-12-29T07:25:46.827197-05:00
 
-1. **U.S. military strike on Cuba lifts dollar and sinks equity futures**  
-   The U.S. launched a precision military airstrike on sites in Cuba to eliminate its drone and missile program, driving haven demand that lifted the dollar while sending U.S. equity futures, emerging-market stocks and currencies, and gold lower. Oil benchmarks initially rose on the news before paring gains, while cruise and airline stocks fell in extended trading even as Caribbean-exposed hotel stocks remained resilient.
+1. **Trump threatens further Cuba strikes as Treasuries fall on fiscal and inflation fears**  
+   Following Monday's precision airstrike on Cuba, President Trump called the operation a complete success but warned "we're not finished," threatening further military action if talks with Havana fail to yield results in the administration's push to weaken or potentially topple the Communist government. While U.S. stocks ended Monday only modestly lower and Treasury yields were initially little changed on hopes the attack would not widen, Treasuries subsequently fell across the curve on Tuesday as the conflict added to concerns over U.S. fiscal health and inflation.
 
-2. **Trump to let AI chip export-control bill become law without his signature**  
-   After previously saying he would sign bipartisan legislation restricting advanced AI chip exports to China, President Trump stated he will neither sign nor veto the bill, allowing it to automatically become law after 10 days without his signature. The decision not to block the legislation revived trade tensions and weighed on semiconductor stocks, U.S. equity futures, and emerging-market assets.
-
-3. **Singapore charges former Nvidia customer Megaspeed over $162M server diversion**  
-   Singapore prosecutors brought criminal charges against former Nvidia customer Megaspeed for allegedly conspiring to transfer 576 Nvidia-powered servers worth $161.84 million as proceeds of crime, granting the company an eight-week extension before its next court hearing. The charges add to ongoing regulatory scrutiny surrounding Nvidia chip diversions and U.S. export controls.
-
-4. **Anthropic engineer confirms placing trojan in Claude Desktop**  
-   An Anthropic engineer confirmed placing a trojan in Claude Desktop. The disclosure follows recent user backlash over Anthropic's model guardrails and an earlier study finding the company's internal safety controls were insufficient to detect rogue AI agents within its systems.
-
-5. **China plans 2027 production capacity controls for solar and battery sectors**  
-   China announced plans to regulate production capacity in its solar and lithium-battery industries in 2027 to curb what authorities termed disorderly and irrational competition.
+2. **U.S. natural gas futures plunge up to 15% on warmer weather forecasts**  
+   U.S. natural gas futures plunged by as much as 15% on Monday, marking their steepest one-day drop since early February after weather forecasts shifted to show substantially warmer conditions in the coming weeks. The selloff extends consecutive losses from before Christmas driven by expectations for mild early-January weather.
