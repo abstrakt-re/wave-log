@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-12-30T07:07:58.038978-05:00",
+  "signals": [
+    {
+      "id": "46d4d10f-f50b-45eb-9851-db600fc6cfbb",
+      "rank": 1,
+      "tags": [
+        "Oracle",
+        "Broadcom",
+        "OpenAI",
+        "Nvidia"
+      ],
+      "thesis": "据The Information报道，甲骨文正筹备采购价值高达157亿美元的博通定制处理器并租赁给OpenAI。该安排旨在降低OpenAI在AI推理方面对英伟达的依赖，此前甲骨文正携手其最大AI客户推进数据中心建设的融资工作。",
+      "title": "甲骨文筹备157亿美元博通定制芯片以租赁给OpenAI"
+    },
+    {
+      "id": "5cd77a47-b3bb-4242-8c03-4b08e4936357",
+      "rank": 2,
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "thesis": "谷歌在监管文件中披露，一名攻击者上周利用泄露的员工凭证，从测试环境中窃取了其两个Gemini AI模型的代码。",
+      "title": "谷歌披露网络攻击导致Gemini AI模型代码被盗"
+    },
+    {
+      "id": "cdb0b066-00f6-4f8f-ab75-ace314629bc1",
+      "rank": 3,
+      "tags": [
+        "Sumitomo Mitsui Banking Corp.",
+        "India",
+        "Yes Bank",
+        "Sumitomo Mitsui Financial Group Inc."
+      ],
+      "thesis": "三井住友金融集团同意通过将其当地分行与印度Yes Bank合并，并注入至多57亿美元资金，从而收购这家贷款机构的控股权。该交易创下印度金融业最大规模的外国投资纪录，凸显出日本大型银行正大举进军印度信贷市场。",
+      "title": "三井住友将以57亿美元交易控股印度Yes Bank"
+    },
+    {
+      "id": "7eeb9fdb-8fbc-4ba4-8611-c0a38fd18ea9",
+      "rank": 4,
+      "tags": [
+        "SK Hynix",
+        "ASML"
+      ],
+      "thesis": "SK海力士宣布计划向阿斯麦控股采购近70亿美元的芯片制造设备，以扩大并支持其存储芯片生产。",
+      "title": "SK海力士计划向阿斯麦采购近70亿美元设备"
+    }
+  ]
+}

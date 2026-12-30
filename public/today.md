@@ -1,9 +1,15 @@
-# Wave Log — 2026-12-29
+# Wave Log — 2026-12-30
 
-Updated: 2026-12-29T07:25:46.827197-05:00
+Updated: 2026-12-30T07:07:58.038978-05:00
 
-1. **Trump threatens further Cuba strikes as Treasuries fall on fiscal and inflation fears**  
-   Following Monday's precision airstrike on Cuba, President Trump called the operation a complete success but warned "we're not finished," threatening further military action if talks with Havana fail to yield results in the administration's push to weaken or potentially topple the Communist government. While U.S. stocks ended Monday only modestly lower and Treasury yields were initially little changed on hopes the attack would not widen, Treasuries subsequently fell across the curve on Tuesday as the conflict added to concerns over U.S. fiscal health and inflation.
+1. **Oracle lines up $15.7B in Broadcom custom chips to lease to OpenAI**  
+   Oracle is lining up to $15.7 billion worth of custom processors from Broadcom to buy and lease to OpenAI, according to a report from The Information. The arrangement aims to reduce OpenAI's reliance on Nvidia for AI inference and follows Oracle's push to fund its data center build-out alongside its largest AI customer.
 
-2. **U.S. natural gas futures plunge up to 15% on warmer weather forecasts**  
-   U.S. natural gas futures plunged by as much as 15% on Monday, marking their steepest one-day drop since early February after weather forecasts shifted to show substantially warmer conditions in the coming weeks. The selloff extends consecutive losses from before Christmas driven by expectations for mild early-January weather.
+2. **Google discloses theft of Gemini AI model code in cyber breach**  
+   Google disclosed in a regulatory filing that an attacker used a compromised employee credential last week to steal code from two of its Gemini AI models out of a testing environment.
+
+3. **Sumitomo Mitsui to take control of India's Yes Bank in $5.7B deal**  
+   Sumitomo Mitsui Financial Group agreed to acquire a controlling stake in India's Yes Bank by merging its local branches with the lender and injecting up to $5.7 billion in capital. The transaction marks the largest foreign investment in India's financial sector and underscores a broader push by Japanese megabanks into India's credit market.
+
+4. **SK Hynix plans nearly $7B equipment purchase from ASML**  
+   SK Hynix announced plans to purchase nearly $7 billion of chipmaking equipment from ASML Holding to expand and support its memory-chip production.

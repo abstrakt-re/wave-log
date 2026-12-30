@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-12-30T07:07:58.038978-05:00",
+  "signals": [
+    {
+      "id": "46d4d10f-f50b-45eb-9851-db600fc6cfbb",
+      "rank": 1,
+      "tags": [
+        "Oracle",
+        "Broadcom",
+        "OpenAI",
+        "Nvidia"
+      ],
+      "thesis": "Oracle is lining up to $15.7 billion worth of custom processors from Broadcom to buy and lease to OpenAI, according to a report from The Information. The arrangement aims to reduce OpenAI's reliance on Nvidia for AI inference and follows Oracle's push to fund its data center build-out alongside its largest AI customer.",
+      "title": "Oracle lines up $15.7B in Broadcom custom chips to lease to OpenAI"
+    },
+    {
+      "id": "5cd77a47-b3bb-4242-8c03-4b08e4936357",
+      "rank": 2,
+      "tags": [
+        "Google",
+        "Gemini"
+      ],
+      "thesis": "Google disclosed in a regulatory filing that an attacker used a compromised employee credential last week to steal code from two of its Gemini AI models out of a testing environment.",
+      "title": "Google discloses theft of Gemini AI model code in cyber breach"
+    },
+    {
+      "id": "cdb0b066-00f6-4f8f-ab75-ace314629bc1",
+      "rank": 3,
+      "tags": [
+        "Sumitomo Mitsui Banking Corp.",
+        "India",
+        "Yes Bank",
+        "Sumitomo Mitsui Financial Group Inc."
+      ],
+      "thesis": "Sumitomo Mitsui Financial Group agreed to acquire a controlling stake in India's Yes Bank by merging its local branches with the lender and injecting up to $5.7 billion in capital. The transaction marks the largest foreign investment in India's financial sector and underscores a broader push by Japanese megabanks into India's credit market.",
+      "title": "Sumitomo Mitsui to take control of India's Yes Bank in $5.7B deal"
+    },
+    {
+      "id": "7eeb9fdb-8fbc-4ba4-8611-c0a38fd18ea9",
+      "rank": 4,
+      "tags": [
+        "SK Hynix",
+        "ASML"
+      ],
+      "thesis": "SK Hynix announced plans to purchase nearly $7 billion of chipmaking equipment from ASML Holding to expand and support its memory-chip production.",
+      "title": "SK Hynix plans nearly $7B equipment purchase from ASML"
+    }
+  ]
+}
