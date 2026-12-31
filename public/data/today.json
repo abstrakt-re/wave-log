@@ -1,49 +1,58 @@
 {
-  "generated_at": "2026-12-30T07:07:58.038978-05:00",
+  "generated_at": "2026-12-31T07:08:40.358496-05:00",
   "signals": [
     {
-      "id": "46d4d10f-f50b-45eb-9851-db600fc6cfbb",
+      "id": "a130d625-d99f-4fdf-b1f9-13a3b74731ab",
       "rank": 1,
       "tags": [
-        "Oracle",
-        "Broadcom",
-        "OpenAI",
-        "Nvidia"
+        "Oil",
+        "Donald Trump",
+        "Iran",
+        "West Texas Intermediate"
       ],
-      "thesis": "Oracle is lining up to $15.7 billion worth of custom processors from Broadcom to buy and lease to OpenAI, according to a report from The Information. The arrangement aims to reduce OpenAI's reliance on Nvidia for AI inference and follows Oracle's push to fund its data center build-out alongside its largest AI customer.",
-      "title": "Oracle lines up $15.7B in Broadcom custom chips to lease to OpenAI"
+      "thesis": "Brent and WTI crude oil futures jumped 6%—putting oil on track for its biggest annual gain in five years—after The New York Times reported that President Trump is considering major new military strikes on Iran. The oil surge reignited inflation concerns and pushed U.S. Treasuries lower, compounding geopolitical pressure in bond markets following Monday's U.S. airstrike on Cuba and ongoing ship attacks near the Strait of Hormuz.",
+      "title": "Oil jumps 6% and Treasuries fall on report Trump weighs major new Iran strikes"
     },
     {
-      "id": "5cd77a47-b3bb-4242-8c03-4b08e4936357",
+      "id": "ba07dc44-35ac-4490-ab1e-e052c647b783",
       "rank": 2,
       "tags": [
-        "Google",
-        "Gemini"
+        "Federal Reserve",
+        "Gold"
       ],
-      "thesis": "Google disclosed in a regulatory filing that an attacker used a compromised employee credential last week to steal code from two of its Gemini AI models out of a testing environment.",
-      "title": "Google discloses theft of Gemini AI model code in cyber breach"
+      "thesis": "Minutes from the Federal Reserve's Dec. 8–9 meeting revealed that all officials backed the December rate hike and nearly all judged further rate increases would be appropriate in 2027, with some open to larger moves amid persistent inflation concerns. Following last week's hotter-than-expected PCE inflation data, the hawkish minutes sent U.S. stocks sharply lower, weighed on gold, and reinforced expectations for higher borrowing costs and continued dollar strength.",
+      "title": "Fed minutes show unanimous support for December hike and signal more increases in 2027"
     },
     {
-      "id": "cdb0b066-00f6-4f8f-ab75-ace314629bc1",
+      "id": "b9234cbf-c677-424b-aff6-0407d5c9ccf9",
       "rank": 3,
       "tags": [
-        "Sumitomo Mitsui Banking Corp.",
-        "India",
-        "Yes Bank",
-        "Sumitomo Mitsui Financial Group Inc."
+        "Nissan"
       ],
-      "thesis": "Sumitomo Mitsui Financial Group agreed to acquire a controlling stake in India's Yes Bank by merging its local branches with the lender and injecting up to $5.7 billion in capital. The transaction marks the largest foreign investment in India's financial sector and underscores a broader push by Japanese megabanks into India's credit market.",
-      "title": "Sumitomo Mitsui to take control of India's Yes Bank in $5.7B deal"
+      "thesis": "Nissan Motor Co. is weighing an equity sale to raise capital as banks scrutinize their relationship with the automaker. The potential stock offering comes as Nissan faces more than $3 billion in bond redemptions coming due in less than a year.",
+      "title": "Nissan weighs equity raise as lenders balk ahead of $3B debt wall"
     },
     {
-      "id": "7eeb9fdb-8fbc-4ba4-8611-c0a38fd18ea9",
+      "id": "9110965c-b0ff-4d28-a599-2cfd4f0f6a11",
       "rank": 4,
       "tags": [
-        "SK Hynix",
-        "ASML"
+        "China",
+        "Purchasing Managers' Index"
       ],
-      "thesis": "SK Hynix announced plans to purchase nearly $7 billion of chipmaking equipment from ASML Holding to expand and support its memory-chip production.",
-      "title": "SK Hynix plans nearly $7B equipment purchase from ASML"
+      "thesis": "China's factory activity contracted for a third consecutive month in December, underscoring persistent weakness in the country's manufacturing sector as Chinese equities head for their worst year since 2022. Meanwhile, the non-manufacturing PMI edged up to 50 from 49.7 in November, snapping two straight months of contraction.",
+      "title": "China's factory activity contracts for third straight month while services stabilize"
+    },
+    {
+      "id": "a986bd4b-09a9-4ce1-93d9-d54c726ec812",
+      "rank": 5,
+      "tags": [
+        "Kalshi",
+        "Bitnomial",
+        "New York",
+        "Coinbase Derivatives"
+      ],
+      "thesis": "A New York federal judge stayed regulatory approvals and temporarily blocked trading of single-stock perpetual futures on Kalshi, Coinbase Derivatives, and Kraken-owned Bitnomial while a legal challenge proceeds.",
+      "title": "Federal judge halts single-stock perpetual futures at Kalshi, Coinbase, and Bitnomial"
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-31T07:08:40.358496-05:00",
+  "signals": [
+    {
+      "id": "a130d625-d99f-4fdf-b1f9-13a3b74731ab",
+      "rank": 1,
+      "tags": [
+        "Oil",
+        "Donald Trump",
+        "Iran",
+        "West Texas Intermediate"
+      ],
+      "thesis": "Brent and WTI crude oil futures jumped 6%—putting oil on track for its biggest annual gain in five years—after The New York Times reported that President Trump is considering major new military strikes on Iran. The oil surge reignited inflation concerns and pushed U.S. Treasuries lower, compounding geopolitical pressure in bond markets following Monday's U.S. airstrike on Cuba and ongoing ship attacks near the Strait of Hormuz.",
+      "title": "Oil jumps 6% and Treasuries fall on report Trump weighs major new Iran strikes"
+    },
+    {
+      "id": "ba07dc44-35ac-4490-ab1e-e052c647b783",
+      "rank": 2,
+      "tags": [
+        "Federal Reserve",
+        "Gold"
+      ],
+      "thesis": "Minutes from the Federal Reserve's Dec. 8–9 meeting revealed that all officials backed the December rate hike and nearly all judged further rate increases would be appropriate in 2027, with some open to larger moves amid persistent inflation concerns. Following last week's hotter-than-expected PCE inflation data, the hawkish minutes sent U.S. stocks sharply lower, weighed on gold, and reinforced expectations for higher borrowing costs and continued dollar strength.",
+      "title": "Fed minutes show unanimous support for December hike and signal more increases in 2027"
+    },
+    {
+      "id": "b9234cbf-c677-424b-aff6-0407d5c9ccf9",
+      "rank": 3,
+      "tags": [
+        "Nissan"
+      ],
+      "thesis": "Nissan Motor Co. is weighing an equity sale to raise capital as banks scrutinize their relationship with the automaker. The potential stock offering comes as Nissan faces more than $3 billion in bond redemptions coming due in less than a year.",
+      "title": "Nissan weighs equity raise as lenders balk ahead of $3B debt wall"
+    },
+    {
+      "id": "9110965c-b0ff-4d28-a599-2cfd4f0f6a11",
+      "rank": 4,
+      "tags": [
+        "China",
+        "Purchasing Managers' Index"
+      ],
+      "thesis": "China's factory activity contracted for a third consecutive month in December, underscoring persistent weakness in the country's manufacturing sector as Chinese equities head for their worst year since 2022. Meanwhile, the non-manufacturing PMI edged up to 50 from 49.7 in November, snapping two straight months of contraction.",
+      "title": "China's factory activity contracts for third straight month while services stabilize"
+    },
+    {
+      "id": "a986bd4b-09a9-4ce1-93d9-d54c726ec812",
+      "rank": 5,
+      "tags": [
+        "Kalshi",
+        "Bitnomial",
+        "New York",
+        "Coinbase Derivatives"
+      ],
+      "thesis": "A New York federal judge stayed regulatory approvals and temporarily blocked trading of single-stock perpetual futures on Kalshi, Coinbase Derivatives, and Kraken-owned Bitnomial while a legal challenge proceeds.",
+      "title": "Federal judge halts single-stock perpetual futures at Kalshi, Coinbase, and Bitnomial"
+    }
+  ]
+}
